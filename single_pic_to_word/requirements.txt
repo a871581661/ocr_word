@@ -1,0 +1,8 @@
+# 训练 / 推理依赖
+# 注意: torch / torchvision 请按本机 CUDA 版本从 https://pytorch.org/get-started/locally/ 安装
+
+torch>=2.1
+torchvision>=0.16
+timm>=1.0.7
+Pillow>=10.0
+numpy>=1.24

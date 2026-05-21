@@ -1,0 +1,33 @@
+# ---- 私人 / 无关材料 ----
+temp/
+yolov8/
+
+# ---- 训练产物 ----
+single_pic_to_word/outputs/
+*.pth
+*.pt
+*.onnx
+*.ckpt
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+
+# ---- IDE / 编辑器 ----
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+
+# ---- 日志 / 临时 ----
+*.log
+*.tmp
